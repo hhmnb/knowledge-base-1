@@ -1,0 +1,18 @@
+{
+  "total_notes": 0,
+  "tagged_notes": 0,
+  "untagged_notes": 0,
+  "placeholder_notes_count": 0,
+  "single_use_tag_count": 0,
+  "top_tags": [],
+  "placeholder_tags": {
+    "category/subcategory": 0,
+    "分类/子类": 0,
+    "大类/子类": 0,
+    "格式为大类/子类": 0,
+    "格式大类/子类": 0,
+    "格式是大类/子类": 0,
+    "格式要求分类/子类": 0
+  },
+  "untagged_files": []
+}

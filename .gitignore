@@ -1,0 +1,22 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 日志文件
+*.log
+
+# 知识库本地数据（视频、笔记草稿）
+Desktop/MyNotes/_videos/
+Desktop/MyNotes/_inbox/
+
+# Playwright 持久化配置（避免提交个人登录信息）
+playwright_profile/
+
+# 系统杂项
+Thumbs.db
+.DS_Store
